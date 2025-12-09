@@ -1,0 +1,39 @@
+body {
+  background-color: #ccc;
+}
+
+.grid {
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+div > div {
+  padding: 8px;
+}
+
+.img-span {
+  display: flex;
+  margin-bottom: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+img {
+  min-height: 28vh;
+  height: 28vh;
+  min-width: 28vh;
+  width: 28vh;
+}
+
+.flex-row {
+  display: flex;
+}
+
+.flex-row > textarea {
+  width: 100%;
+  text-align: center;
+  border: 0;
+  background-color: #ffffff00;
+  resize: none;
+}
